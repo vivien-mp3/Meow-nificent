@@ -44,3 +44,12 @@ func GetRandomCatPicture() ([]models.CatPicture, error) {
 	return picture, nil
 
 }
+
+func GetCatPictures() ([]models.CatPicture, error) {
+	var picture []models.CatPicture
+	err := get(CatURL, "/images/search?&order=ASC", &picture)
+	if shortcuts.CheckError(err, "Une erreur s'est produite, le model n'a pas pu être copié") { return picture, err }
+
+	return picture, nil
+
+}

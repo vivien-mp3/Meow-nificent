@@ -1,14 +1,19 @@
 {{define "randomasscat"}}
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" class="randomasscat">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="static/css/style.css">
 </head>
-<body>
-    <h1>Hi !!!</h1>
-    <img src="{{.Url}}" width="{{.Width}}" height="{{.Height}}">
+<body class="randomasscat">
+
+    <div class="randomasscat">
+        <h1>Hi !!!</h1><br>
+        <img src="{{.Url}}" width="{{.Width}}" height="{{.Height}}">
+    </div>
+    
 </body>
 </html>
 {{end}}
