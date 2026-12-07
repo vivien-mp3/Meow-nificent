@@ -23,7 +23,7 @@ func get(URL, endpoint string, dest any) error {
 
 
 
-	request.Header.Set("X-Api-Key", "")
+	request.Header.Set("X-Api-Key", "live_hiSfUG0FdCVgunPGTkcNaDcp6NUKsV3Rt9aRdC3By4bkuoebknCrLpqWkRY7VTQg")
 
 	response, responseErr := client.Do(request)
 	if shortcuts.CheckError(responseErr, "Une erreur s'est passé durant la réponse.") { return responseErr }
